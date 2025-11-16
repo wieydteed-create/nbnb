@@ -1,0 +1,5 @@
+{
+  "name": "수학 공식 탐험가 (Math Formula Explorer)",
+  "description": "초등학생부터 고등학생까지 수학 공식이나 개념을 입력하면 AI가 학년에 맞춰 쉽고 자세하게 설명해주는 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
